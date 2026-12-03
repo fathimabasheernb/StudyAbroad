@@ -11,8 +11,8 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <main className="min-h-screen w-full overflow-hidden bg-[#FCFBF9]">
-      <header className="relative w-full overflow-hidden bg-[#2045E8]">
+    <main className="min-h-screen w-full bg-[#FCFBF9]">
+      <header className="relative w-full bg-[#2045E8]">
         <Navbar />
         <Hero />
       </header>

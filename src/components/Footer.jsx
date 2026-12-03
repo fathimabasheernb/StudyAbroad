@@ -1,100 +1,61 @@
-import { Mail, Phone, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail, Phone } from "lucide-react";
+
+import GooglePlay from "../assets/GooglePlay.png";
+import AppStore from "../assets/AppStore.png";
 
 function Footer() {
   return (
-    <footer className="relative z-0 bg-[#202020] px-5 pb-10 pt-28 text-white sm:px-8 sm:pt-32 lg:px-[7%] lg:pb-12 lg:pt-36">
+    <footer className="relative z-0 bg-[#202020] px-5 pb-8 pt-[225px] text-white sm:px-8 sm:pt-[235px] lg:px-[7%] lg:pb-10 lg:pt-[245px]">
 
-      <div className="mx-auto max-w-[1150px]">
+      <div className="relative z-10 mx-auto max-w-[1260px]">
 
-        {/* Footer Columns */}
-        <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1.2fr_1.2fr] lg:gap-14">
+        {/* TOP SECTION */}
+        <div className="flex flex-col justify-between gap-10 border-b border-white/15 pb-10 md:flex-row md:items-center">
 
           {/* Brand */}
           <div>
             <a
               href="#home"
-              className="inline-flex items-center gap-2 text-2xl font-extrabold tracking-tight"
+              className="text-3xl font-extrabold tracking-tight"
             >
-              Study<span className="text-[#FFCB22]">Abroad.</span>
+              StudyAbroad
             </a>
 
-            <p className="mt-5 max-w-[260px] text-xs leading-7 text-white/50">
-              A smarter way to manage your study abroad agency and student
-              journeys. Simplify your work and grow your business with confidence.
+            <p className="mt-4 max-w-[500px] text-sm leading-7 text-white/50">
+              Simplifying study abroad operations for agencies and
+              counselling teams.
             </p>
-
-            <a
-              href="#contact"
-              className="mt-6 inline-flex items-center gap-2 text-xs font-semibold text-[#FFCB22] transition-all duration-300 hover:gap-3"
-            >
-              Get Started <ArrowUpRight size={14} />
-            </a>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h3 className="text-sm font-bold">Quick Links</h3>
+          {/* Partner and App Downloads */}
+          <div className="flex flex-col gap-5 md:items-end">
 
-            <div className="mt-6 flex flex-col gap-5 text-xs text-white/50">
-              <a href="#home" className="transition hover:text-[#FFCB22]">
-                Home
-              </a>
-              <a href="#features" className="transition hover:text-[#FFCB22]">
-                Features
-              </a>
-              <a href="#steps" className="transition hover:text-[#FFCB22]">
-                How It Works
-              </a>
-              <a href="#contact" className="transition hover:text-[#FFCB22]">
-                Contact
-              </a>
+            {/* Made by Lilac */}
+            <div className="flex items-center gap-3">
+              <span className="text-xs text-white/40">Made by</span>
+
+              <span className="text-3xl font-black tracking-tight text-white/50">
+                ◢ Lilac
+              </span>
             </div>
-          </div>
 
-          {/* Platform */}
-          <div>
-            <h3 className="text-sm font-bold">Our Platform</h3>
+            {/* App Store Buttons */}
+            <div className="flex items-center gap-3">
 
-            <div className="mt-6 flex flex-col gap-5 text-xs text-white/50">
-              <a href="#features" className="transition hover:text-[#FFCB22]">
-                Student Management
-              </a>
-              <a href="#features" className="transition hover:text-[#FFCB22]">
-                Application Tracking
-              </a>
-              <a href="#features" className="transition hover:text-[#FFCB22]">
-                University Management
-              </a>
-              <a href="#features" className="transition hover:text-[#FFCB22]">
-                Reports & Insights
-              </a>
-            </div>
-          </div>
-
-          {/* Contact */}
-          <div>
-            <h3 className="text-sm font-bold">Contact Us</h3>
-
-            <div className="mt-6 flex flex-col gap-5 text-xs text-white/50">
-
-              <a
-                href="mailto:hello@example.com"
-                className="flex items-center gap-3 transition hover:text-[#FFCB22]"
-              >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#FFCB22]">
-                  <Mail size={16} />
-                </span>
-                hello@example.com
+              <a href="#" aria-label="Google Play">
+                <img
+                  src={GooglePlay}
+                  alt="Get it on Google Play"
+                  className="h-10 w-auto object-contain transition hover:-translate-y-1"
+                />
               </a>
 
-              <a
-                href="tel:+910000000000"
-                className="flex items-center gap-3 transition hover:text-[#FFCB22]"
-              >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#FFCB22]">
-                  <Phone size={16} />
-                </span>
-                +91 00000 00000
+              <a href="#" aria-label="App Store">
+                <img
+                  src={AppStore}
+                  alt="Download on the App Store"
+                  className="h-10 w-auto object-contain transition hover:-translate-y-1"
+                />
               </a>
 
             </div>
@@ -102,16 +63,105 @@ function Footer() {
 
         </div>
 
-        {/* Copyright */}
-        <div className="flex flex-col justify-between gap-4 pt-8 text-[10px] text-white/40 sm:flex-row sm:items-center">
 
-          <p>© 2026 StudyAbroad. All rights reserved.</p>
+        {/* BOTTOM INFORMATION SECTION */}
+        <div className="grid grid-cols-1 gap-10 border-b border-white/10 py-10 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.5fr] lg:gap-16">
 
-          <p>Designed for smarter agency management.</p>
+          {/* Solutions */}
+          <div>
+            <h3 className="text-sm font-semibold">Solutions</h3>
+
+            <div className="mt-4 flex flex-col gap-3 text-xs text-white/45">
+              <a href="#home" className="transition hover:text-[#FFCB22]">
+                Home
+              </a>
+
+              <a href="#features" className="transition hover:text-[#FFCB22]">
+                Features
+              </a>
+
+              <a href="#steps" className="transition hover:text-[#FFCB22]">
+                How It Works
+              </a>
+            </div>
+          </div>
+
+
+          {/* Platform */}
+          <div>
+            <h3 className="text-sm font-semibold">Platform</h3>
+
+            <div className="mt-4 flex flex-col gap-3 text-xs text-white/45">
+              <a href="#features" className="transition hover:text-[#FFCB22]">
+                About Us
+              </a>
+
+              <a href="#faq" className="transition hover:text-[#FFCB22]">
+                FAQs
+              </a>
+
+              <a href="#contact" className="transition hover:text-[#FFCB22]">
+                Contact Us
+              </a>
+            </div>
+          </div>
+
+
+          {/* Contact and Copyright */}
+          <div className="flex flex-col gap-5 lg:items-end">
+
+            <p className="text-right text-[11px] text-white/40">
+              © 2026 StudyAbroad. All rights reserved.
+              <span className="mx-2">|</span>
+              <a href="#" className="hover:text-[#FFCB22]">
+                Privacy Policy
+              </a>
+              <span className="mx-2">|</span>
+              <a href="#" className="hover:text-[#FFCB22]">
+                Terms & Conditions
+              </a>
+            </p>
+
+            <div className="flex flex-wrap items-center gap-5">
+
+              <a
+                href="tel:+918360139952"
+                className="flex items-center gap-3 text-sm transition hover:text-[#FFCB22]"
+              >
+                <Phone size={19} className="text-[#FFCB22]" />
+                +91 83601 39952
+              </a>
+
+              <a
+                href="mailto:info@lilacinfotech.com"
+                className="flex items-center gap-3 text-sm transition hover:text-[#FFCB22]"
+              >
+                <Mail size={19} className="text-[#FFCB22]" />
+                info@lilacinfotech.com
+              </a>
+
+            </div>
+
+          </div>
 
         </div>
 
       </div>
+
+
+      {/* LARGE OUTLINED BACKGROUND TEXT */}
+      <div className="pointer-events-none relative mt-8 h-[110px] overflow-hidden sm:h-[150px] lg:h-[150px]">
+        <p
+          className="absolute left-1/2 top-0 -translate-x-1/2 whitespace-nowrap text-[100px] font-black leading-none tracking-tight text-transparent sm:text-[150px] lg:text-[210px]"
+          style={{
+            WebkitTextStroke: "1px rgba(255, 203, 34, 0.22)",
+          }}
+        >
+          STUDYABROAD
+        </p>
+
+      </div>
+
     </footer>
   );
 }

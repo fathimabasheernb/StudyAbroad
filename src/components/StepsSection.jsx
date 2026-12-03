@@ -1,127 +1,133 @@
+import {
+  ArrowUpRight,
+} from "lucide-react";
+
 import businessIcon1 from "../assets/Business Growth Icon Set 1.png";
 import businessIcon2 from "../assets/Business Growth Icon Set 2.png";
 import businessIcon3 from "../assets/Business Growth Icon Set 2(1).png";
 import businessIcon4 from "../assets/Business Growth Icon Set 2(2).png";
-import arrowImage from "../assets/sdfw 1.png";
+import decorativeArrow from "../assets/sdfw 1.png";
 
 function StepsSection() {
   const steps = [
     {
-      image: businessIcon1,
+      number: "01",
       title: "Set Up Your Agency",
       description:
-        "Create your agency profile and configure your workspace.",
+        "Create your agency account and set up your team.",
+      image: businessIcon1,
     },
     {
-      image: businessIcon2,
+      number: "02",
       title: "Add Students",
       description:
-        "Add student details and organize their information.",
+        "Create student profiles and manage their inquiries.",
+      image: businessIcon2,
     },
     {
-      image: businessIcon3,
+      number: "03",
       title: "Manage Applications",
       description:
         "Track applications, documents and admission progress.",
+      image: businessIcon3,
     },
     {
-      image: businessIcon4,
+      number: "04",
       title: "Get Results",
       description:
-        "Monitor progress and achieve better outcomes.",
+        "Manage enrolments and grow your agency.",
+      image: businessIcon4,
     },
   ];
 
   return (
     <section
       id="steps"
-      className="relative rounded-t-[30px] bg-[#222222] px-5 pb-0 pt-14 text-white sm:px-8 sm:pt-16 lg:px-[7%]"
+      className="relative bg-white px-5 pb-8 pt-10 sm:px-8 lg:px-[7%] lg:pt-12"
     >
-      <div className="relative z-10 mx-auto max-w-[1150px]">
+      <div className="relative mx-auto min-h-[430px] max-w-[1150px]">
 
-        {/* Heading */}
-        <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
+        {/* DARK BACKGROUND PANEL */}
+        <div className="absolute inset-x-0 top-0 h-[300px] rounded-[24px] border-2 border-[#32B5F0] bg-[#222222] sm:h-[300px]" />
 
+        {/* HEADER */}
+        <div className="relative z-10 flex flex-col justify-between gap-6 px-6 pt-9 sm:px-10 md:flex-row md:items-start lg:px-16 lg:pt-10">
+
+          {/* Heading */}
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-widest text-[#FFCB22]">
-              Simple Process
+            <p className="text-[9px] font-bold uppercase tracking-[2px] text-[#FFCB22]">
+              How It Works
             </p>
 
-            <h2 className="mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">
+            <h2 className="mt-2 text-3xl font-extrabold leading-[1.08] text-white sm:text-4xl">
               Get Started in
               <br />
               4 Simple Steps
             </h2>
           </div>
 
-          <div className="max-w-[340px]">
-            <p className="text-xs leading-6 text-white/60 sm:text-sm">
-              Start managing your study abroad agency with a simple and
-              organized workflow.
+          {/* Description and Button */}
+          <div className="max-w-[350px] md:pt-1">
+            <p className="text-xs leading-6 text-white/55 sm:text-sm">
+              Simplify your workflow with an easy step-by-step process,
+              from agency setup to successful results.
             </p>
 
             <a
               href="#contact"
-              className="mt-4 inline-flex items-center rounded-full bg-[#2045E8] px-5 py-2.5 text-xs font-bold text-white transition duration-300 hover:bg-blue-600"
+              className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#2045E8] px-5 py-2.5 text-[10px] font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#3158F5]"
             >
-              Get Started ↗
+              Book a Free Demo
+              <ArrowUpRight size={13} />
             </a>
           </div>
-
         </div>
 
-        {/* Steps Cards */}
-        <div className="relative mt-10">
+        {/* DOTTED CIRCULAR PATHS */}
+        <div className="pointer-events-none absolute left-[12%] top-[125px] hidden h-[190px] w-[190px] rounded-full border border-dashed border-white/25 lg:block" />
 
-          {/* Dotted Decorative Path */}
-          <div className="pointer-events-none absolute left-[8%] top-1/2 hidden h-[180px] w-[84%] -translate-y-1/2 rounded-full border border-dashed border-white/25 lg:block" />
+        <div className="pointer-events-none absolute left-[52%] top-[125px] hidden h-[190px] w-[190px] rounded-full border border-dashed border-white/25 lg:block" />
 
-          <div className="relative grid grid-cols-1 items-start gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        {/* STEP CARDS */}
+        <div className="relative z-10 mx-auto mt-9 grid max-w-[1050px] grid-cols-1 gap-5 px-6 sm:grid-cols-2 lg:absolute lg:left-1/2 lg:top-[145px] lg:mt-0 lg:w-[92%] lg:-translate-x-1/2 lg:grid-cols-4 lg:gap-5 lg:px-0">
 
-            {steps.map((step, index) => (
-              <div
-                key={index}
-                className={`relative z-10 flex min-h-[220px] flex-col items-center justify-start rounded-[10px] bg-[#FFB91E] px-5 py-5 text-center text-[#222222] shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl ${
-                  index % 2 !== 0 ? "lg:mt-10" : ""
-                }`}
-              >
+          {steps.map((step, index) => (
+            <div
+              key={step.number}
+              className={`flex min-h-[190px] flex-col items-center justify-center rounded-[10px] bg-[#FFB91E] px-5 py-5 text-center shadow-[0_8px_20px_rgba(0,0,0,0.12)] transition-transform duration-300 hover:-translate-y-2 ${
+                index % 2 === 1 ? "lg:mt-10" : "lg:mt-0"
+              }`}
+            >
 
-                {/* Illustration */}
-                <div className="flex h-[75px] w-full items-center justify-center">
-                  <img
-                    src={step.image}
-                    alt={step.title}
-                    className="h-[70px] w-[70px] object-contain"
-                  />
-                </div>
+              {/* Illustration */}
+              <img
+                src={step.image}
+                alt=""
+                className="mb-3 h-[100px] w-[122px] object-contain"
+              />
 
-                {/* Card Content */}
-                <div className="mt-3">
-                  <h3 className="text-xs font-extrabold sm:text-sm">
-                    {step.title}
-                  </h3>
+              {/* Title */}
+              <h3 className="text-sm font-extrabold text-[#252525]">
+                {step.title}
+              </h3>
 
-                  <p className="mx-auto mt-2 max-w-[190px] text-[10px] leading-4 text-black/65 sm:text-[11px]">
-                    {step.description}
-                  </p>
-                </div>
+              {/* Description */}
+              <p className="mt-2 max-w-[200px] text-[11px] leading-[1.5] text-[#55401B]">
+                {step.description}
+              </p>
 
-              </div>
-            ))}
-
-          </div>
+            </div>
+          ))}
         </div>
+
+        {/* DECORATIVE BLUE ARROW */}
+        <img
+          src={decorativeArrow}
+          alt=""
+          className="absolute bottom-0 left-5 z-20 w-[145px] object-contain sm:left-10 sm:w-[155px] lg:left-[-35px] lg:w-[160px]"
+        />
 
       </div>
-
-      {/* Decorative Arrow */}
-      <img
-        src={arrowImage}
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-12 left-[5%] z-20 w-[110px] object-contain sm:w-[140px] lg:left-[5%] lg:w-[155px]"
-      />
-
     </section>
   );
 }
